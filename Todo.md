@@ -1,5 +1,5 @@
 - [ ] [Document intuitions behind the extension testing logic](#document-intuitions-behind-the-extension-testing-logic)
-- [ ] [Try to automate using TS as ground truth for tests](#try-to-automate-using-ts-as-ground-truth-for-tests)
+- [x] [Try to automate using TS as ground truth for tests](#try-to-automate-using-ts-as-ground-truth-for-tests)
 
 
 # Document intuitions behind the extension testing logic
